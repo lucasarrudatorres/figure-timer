@@ -8,6 +8,28 @@
 
 O Figure Timer ajuda operadores a organizar gravações, descansos e refeições de acordo com o horário real de início e a meta diária, acompanhando o tempo gravado e o desempenho ao longo da semana.
 
+## Screenshots
+
+<table>
+  <tr>
+    <td align="center">
+      <img src="assets/screenshots/splash-screen.png" width="220" alt="Tela de abertura do Figure Timer" />
+      <br />
+      <sub>Tela de abertura</sub>
+    </td>
+    <td align="center">
+      <img src="assets/screenshots/shift-selection.png" width="220" alt="Tela de escolha de turno" />
+      <br />
+      <sub>Escolha de turno</sub>
+    </td>
+    <td align="center">
+      <img src="assets/screenshots/performance-weekly.png" width="220" alt="Painel de desempenho semanal" />
+      <br />
+      <sub>Painel de desempenho semanal</sub>
+    </td>
+  </tr>
+</table>
+
 ## Funcionalidades
 
 - Seleção de turno da manhã ou tarde.
@@ -55,6 +77,16 @@ node tests/shifts.cjs
 ## Situação do projeto
 
 Versão piloto. A lógica compartilhada está disponível nos dois projetos nativos. No iOS, recursos de segundo plano, alertas com tela bloqueada e comandos de voz não possuem paridade confirmada com Android. É necessário validar em aparelhos reais antes da distribuição em produção.
+
+## Estrutura do projeto
+
+| Caminho | Finalidade |
+| --- | --- |
+| `www/` | Interface compartilhada e lógica do timer |
+| `android/` | Aplicação nativa Android |
+| `ios/` | Aplicação nativa iOS |
+| `tests/` | Testes da lógica de turnos |
+| `assets/screenshots/` | Capturas usadas no README |
 
 ## Autor
 

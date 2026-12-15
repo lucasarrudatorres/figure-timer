@@ -10,6 +10,28 @@
 
 Figure Timer helps data collection operators organize recording sessions, breaks and meals around their actual start time and daily recording target. It provides a live timer and performance history without requiring operators to manually calculate their remaining recording time.
 
+## Screenshots
+
+<table>
+  <tr>
+    <td align="center">
+      <img src="assets/screenshots/splash-screen.png" width="220" alt="Figure Timer splash screen" />
+      <br />
+      <sub>Splash screen</sub>
+    </td>
+    <td align="center">
+      <img src="assets/screenshots/shift-selection.png" width="220" alt="Shift selection screen" />
+      <br />
+      <sub>Shift selection</sub>
+    </td>
+    <td align="center">
+      <img src="assets/screenshots/performance-weekly.png" width="220" alt="Weekly performance dashboard" />
+      <br />
+      <sub>Weekly performance dashboard</sub>
+    </td>
+  </tr>
+</table>
+
 ## Features
 
 - Morning and afternoon shift selection.
@@ -68,6 +90,7 @@ The shared timer and planning logic are available in both native projects. Andro
 | `android/` | Android native application |
 | `ios/` | iOS native application |
 | `tests/` | Shift logic tests |
+| `assets/screenshots/` | README screenshots |
 
 ## Author
 
