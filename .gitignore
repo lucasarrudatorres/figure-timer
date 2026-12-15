@@ -1,0 +1,33 @@
+# Dependencies
+node_modules/
+
+# Android
+.gradle/
+**/build/
+android/local.properties
+*.apk
+*.aab
+*.jks
+*.keystore
+
+# iOS
+Pods/
+DerivedData/
+xcuserdata/
+*.ipa
+*.p12
+*.mobileprovision
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# IDE
+.idea/
+.vscode/
+
+# System
+.DS_Store
+Thumbs.db
+*.log

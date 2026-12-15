@@ -1,0 +1,8 @@
+FIGURE TIMER — TURNOS
+Manhã: 05:30–14:30, gravação até 14:00.
+Tarde: 14:15–23:05, gravação até 22:40.
+Escolha o turno, meta, descanso e refeição. O planejamento começa no horário real e é recalculado durante o turno. Pausas sugeridas a cada 60 minutos; duração de 5 ou 10 minutos. Refeição sugerida aproximadamente 4 horas após início da configuração, ajustável. Sem tolerância de gravação.
+Android: npm install; npx cap sync android; npx cap open android.
+iOS (macOS/Xcode): npm install; npx cap sync ios; npx cap open ios. Assine o app no Xcode.
+O iOS usa o timer compartilhado, não o serviço Android. Alertas/voz em segundo plano e tela bloqueada não são garantidos; o iOS pode suspender JavaScript. Os timestamps permitem recalcular a contagem ao voltar. Não foi compilado nem testado em aparelhos reais.
+Teste de lógica: node tests/shifts.cjs
